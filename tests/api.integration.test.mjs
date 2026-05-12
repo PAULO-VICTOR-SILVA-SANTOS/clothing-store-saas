@@ -170,7 +170,7 @@ describe('proteção de gestão (JWT)', () => {
     const body = {
       nome: 'Peça integração',
       marca: 'Teste',
-      categoria: 'Camisetas e blusas',
+      categoria: 'Vestidos',
       preco: 29.9,
       estoque: 3,
       uso: 'Descrição teste',

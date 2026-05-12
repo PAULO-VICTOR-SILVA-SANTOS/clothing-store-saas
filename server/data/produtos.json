@@ -3,7 +3,7 @@
     "id": "api-exemplo-1",
     "nome": "Camiseta exemplo (servidor)",
     "marca": "Castro Multimarcas",
-    "categoria": "Camisetas e blusas",
+    "categoria": "Vestidos",
     "subcategoria": "GET /produtos",
     "preco": 59.9,
     "imagens": [

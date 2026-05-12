@@ -2,8 +2,8 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   server: {
-    /** Evita no Windows `localhost` resolver para ::1 enquanto o Vite escuta só em IPv4. */
-    host: '127.0.0.1',
+    /** Escuta em todas as interfaces (LAN); no mesmo PC prefira http://127.0.0.1:5173 se localhost falhar (IPv6). */
+    host: true,
     port: 5173,
     proxy: {
       '/produtos': {
@@ -33,7 +33,7 @@ export default defineConfig({
     }
   },
   preview: {
-    host: '127.0.0.1',
+    host: true,
     port: 4173,
   },
 })

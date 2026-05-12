@@ -8,18 +8,18 @@ html {
 
 :root {
   /* Fundo geral alinhado ao tom quente da página de cadastro */
-  --bg: #ebe4dc;
+  --bg: #f5ede0;
   --surface: #ffffff;
-  --surface-2: #f2ebe4;
+  --surface-2: #f5ede0;
   --text: #11213a;
   --muted: #5c5348;
-  --primary: #ff5a1f;
-  --primary-strong: #e94b12;
+  --primary: #8b1a1a;
+  --primary-strong: #8b1a1a;
   --line: #d8cfc4;
   --success: #0b8f5a;
   --shadow: 0 14px 36px rgba(34, 22, 14, 0.1);
   /* Cabeçalho (catálogo, carrinho, pagamento, admin) — mesma sintonia do painel cadastro */
-  --topbar-gradient: linear-gradient(160deg, #2a1f18 0%, #3d2b1f 38%, #4a3428 62%, #6b4e3d 100%);
+  --topbar-gradient: linear-gradient(160deg, #1a0a0a 0%, #1a0a0a 38%, #1a0a0a 62%, #1a0a0a 100%);
   --topbar-shine: radial-gradient(circle at 88% 0%, rgba(212, 165, 116, 0.28), transparent 42%),
     radial-gradient(circle at 8% 100%, rgba(139, 90, 43, 0.18), transparent 38%);
 }
@@ -34,7 +34,7 @@ body {
   color: var(--text);
   background:
     radial-gradient(circle at 10% 0%, rgba(212, 165, 116, 0.16), transparent 40%),
-    radial-gradient(circle at 90% 18%, rgba(42, 31, 24, 0.08), transparent 32%),
+    radial-gradient(circle at 90% 18%, rgba(26, 10, 10, 0.08), transparent 32%),
     var(--bg);
   min-height: 100vh;
   min-height: 100dvh;
@@ -162,15 +162,15 @@ textarea.admin-descricao-empresa {
 }
 
 .catalog-api-warning {
-  border: 1px solid rgba(196, 92, 38, 0.65);
-  background: rgba(196, 92, 38, 0.09);
+  border: 1px solid rgba(139, 26, 26, 0.65);
+  background: rgba(139, 26, 26, 0.09);
   margin-bottom: 14px;
 }
 
 input:focus,
 select:focus,
 textarea:focus {
-  outline: 2px solid rgba(255, 90, 31, 0.35);
+  outline: 2px solid rgba(139, 26, 26, 0.35);
   border-color: var(--primary);
 }
 
@@ -292,8 +292,8 @@ textarea:focus {
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.04em;
-  background: #ffe7dc;
-  color: #8e3208;
+  background: #f5ede0;
+  color: #c4302b;
 }
 
 .product-footer {
@@ -438,16 +438,16 @@ td {
   display: flex;
   align-items: center;
   text-shadow:
-    -1px -1px 0 #ffd84d,
-    1px -1px 0 #ffd84d,
-    -1px 1px 0 #ffd84d,
-    1px 1px 0 #ffd84d;
+    -1px -1px 0 #c4302b,
+    1px -1px 0 #c4302b,
+    -1px 1px 0 #c4302b,
+    1px 1px 0 #c4302b;
 }
 .brand-accent {
-  color: #f4d58d;
+  color: #c4302b;
 }
 .brand-tagline {
-  color: #f0c97a;
+  color: #c4302b;
   font-size: 1.22rem;
   font-weight: 900;
   letter-spacing: 0.11em;
@@ -455,7 +455,7 @@ td {
   white-space: nowrap;
   text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
   animation: brandTextIn 700ms cubic-bezier(.22,.8,.2,1) 120ms both;
-  -webkit-text-stroke: 1px #ffd84d;
+  -webkit-text-stroke: 1px #c4302b;
 }
 
 .brand-logo {
@@ -469,7 +469,7 @@ td {
   right: -4px;
   bottom: -4px;
   height: 2px;
-  background: linear-gradient(90deg, rgba(255,124,69,0), rgba(255,124,69,0.9), rgba(255,124,69,0));
+  background: linear-gradient(90deg, rgba(139, 26, 26, 0), rgba(139, 26, 26, 0.9), rgba(139, 26, 26, 0));
   transform: scaleX(0.2);
   transform-origin: left;
   opacity: 0;
@@ -499,13 +499,13 @@ td {
   left: 16px;
   bottom: 16px;
   z-index: 50;
-  background: linear-gradient(145deg, #5c4332, #3d2b1f);
+  background: linear-gradient(145deg, #1a0a0a, #1a0a0a);
   color: #fff8f0;
   border-color: rgba(255, 220, 180, 0.2);
   box-shadow: 0 10px 28px rgba(12, 6, 4, 0.35);
 }
 .floating-back:hover {
-  background: linear-gradient(145deg, #6b4e3d, #4a3428);
+  background: linear-gradient(145deg, #1a0a0a, #1a0a0a);
 }
 
 .floating-cart {
@@ -513,7 +513,7 @@ td {
   right: 16px;
   bottom: 16px;
   z-index: 52;
-  background: linear-gradient(145deg, #4a3428, #2a1f18);
+  background: linear-gradient(145deg, #1a0a0a, #1a0a0a);
   color: #fff8f0;
   border-color: rgba(255, 220, 180, 0.18);
   box-shadow: 0 10px 28px rgba(12, 6, 4, 0.38);
@@ -522,7 +522,7 @@ td {
   gap: 8px;
 }
 .floating-cart:hover {
-  background: linear-gradient(145deg, #5c4332, #36261c);
+  background: linear-gradient(145deg, #1a0a0a, #1a0a0a);
 }
 
 .floating-cart-badge {
@@ -530,7 +530,7 @@ td {
   height: 24px;
   border-radius: 999px;
   background: #d4a574;
-  color: #2a1f18;
+  color: #1a0a0a;
   display: grid;
   place-items: center;
   font-weight: 900;
@@ -1075,8 +1075,8 @@ fieldset legend {
   transition: border-color 0.15s, background 0.15s;
 }
 .radio-card input[type="radio"] { margin-top: 3px; accent-color: var(--primary); }
-.radio-card:hover          { border-color: var(--primary); background: rgba(255,90,31,0.04); }
-.radio-card.selected       { border-color: var(--primary); background: rgba(255,90,31,0.07); }
+.radio-card:hover          { border-color: var(--primary); background: rgba(139, 26, 26, 0.04); }
+.radio-card.selected       { border-color: var(--primary); background: rgba(139, 26, 26, 0.07); }
 .radio-card p              { margin: 2px 0 0; }
 .pix-key {
   color: #0d4c92;
@@ -1199,7 +1199,7 @@ fieldset legend {
 
 /* Fundo alinhado ao painel da landing (evita faixa do gradiente padrão do body no modo estreito) */
 body.cadastro-landing-active {
-  background: #221a15;
+  background: #1a0a0a;
 }
 
 @media (min-width: 901px) {
@@ -1207,7 +1207,7 @@ body.cadastro-landing-active {
     background:
       radial-gradient(circle at 10% 0%, rgba(212, 165, 116, 0.12), transparent 42%),
       radial-gradient(circle at 90% 20%, rgba(17, 33, 58, 0.1), transparent 32%),
-      #221a15;
+      #1a0a0a;
   }
 }
 
@@ -1234,7 +1234,7 @@ body.cadastro-landing-active {
       rgba(255, 255, 255, 0.04) 14px,
       rgba(255, 255, 255, 0.04) 15px
     ),
-    linear-gradient(160deg, #2a1f18 0%, #4a3428 45%, #6b4e3d 100%);
+    linear-gradient(160deg, #1a0a0a 0%, #1a0a0a 45%, #1a0a0a 100%);
   pointer-events: none;
   z-index: 0;
 }
@@ -1341,7 +1341,7 @@ body.cadastro-landing-active {
 
 .cadastro-club-brand-line {
   display: block;
-  font-size: clamp(1.48rem, 4vw, 2.12rem);
+  font-size: clamp(1.28rem, 3.45vw, 1.82rem);
   color: #fffaf3;
   text-shadow:
     0 1px 0 rgba(0, 0, 0, 0.45),
@@ -1350,10 +1350,10 @@ body.cadastro-landing-active {
 }
 
 .cadastro-club-brand-line--accent {
-  font-size: clamp(1.02rem, 2.65vw, 1.58rem);
+  font-size: clamp(0.88rem, 2.28vw, 1.36rem);
   font-weight: 700;
   letter-spacing: 0.14em;
-  color: #f4d58d;
+  color: #c4302b;
   text-shadow:
     0 1px 0 rgba(0, 0, 0, 0.5),
     0 3px 22px rgba(0, 0, 0, 0.5);
@@ -1365,7 +1365,7 @@ body.cadastro-landing-active {
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: #f0d4a8;
+  color: #c4302b;
 }
 
 .cadastro-club-nav {
@@ -1468,7 +1468,7 @@ body.cadastro-landing-active {
 }
 
 .cadastro-club-stepbar .step-item.active {
-  color: #ffd89a;
+  color: #c4302b;
 }
 
 .cadastro-club-stepbar .step-item.done {
@@ -1514,7 +1514,7 @@ body.cadastro-landing-active {
 }
 
 .cadastro-req {
-  color: #ffb38a;
+  color: #c4302b;
   font-weight: 800;
 }
 
@@ -1587,7 +1587,7 @@ body.cadastro-landing-active {
   letter-spacing: 0.04em;
   cursor: pointer;
   color: #2c1f14;
-  background: linear-gradient(180deg, #fffefb 0%, #f2e6d6 100%);
+  background: linear-gradient(180deg, #fffefb 0%, #f5ede0 100%);
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
@@ -1634,11 +1634,11 @@ body.cadastro-landing-active {
   }
 
   .cadastro-club-brand-line {
-    font-size: clamp(1.5rem, 4.8vw, 2.1rem);
+    font-size: clamp(1.3rem, 4.1vw, 1.8rem);
   }
 
   .cadastro-club-brand-line--accent {
-    font-size: clamp(1.1rem, 3.4vw, 1.55rem);
+    font-size: clamp(0.95rem, 2.9vw, 1.33rem);
     letter-spacing: 0.1em;
   }
 
@@ -1663,11 +1663,11 @@ body.cadastro-landing-active {
   }
 
   .cadastro-club-brand-line {
-    font-size: 1.2rem;
+    font-size: 1.03rem;
   }
 
   .cadastro-club-brand-line--accent {
-    font-size: 0.92rem;
+    font-size: 0.79rem;
     letter-spacing: 0.08em;
   }
 

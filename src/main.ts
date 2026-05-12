@@ -1,8 +1,8 @@
 import './style.css'
 import * as storeApi from './api/storeApi'
 import { finalizeAdminProductImages } from './utils/adminImages'
-import logoLugarDasTintas from '../images/LOGO CASTRO MULTIMARCAS.png'
-import cadastroLojaBg from '../images/cadastro-loja-castro.png'
+import logoLugarDasTintas from '../images/LOGO_LOJA_MAGA.png'
+import cadastroLojaBg from '../images/FOTO_MAGA_DE_PERFIL.png'
 import camisa1Img from '../images/camisa 1.jpg'
 import camisa2Img from '../images/camisa 2.jpg'
 import camisa3Img from '../images/camisa 3.jpg'
@@ -41,12 +41,12 @@ type Customer = {
 }
 
 type Category =
-  | 'Camisetas e blusas'
+  | 'Vestidos'
   | 'Calças e jeans'
   | 'Vestidos e saias'
-  | 'Shorts e bermudas'
+  | 'Conjuntos'
   | 'Calçados'
-  | 'Acessórios'
+  | 'Calças e Macacões'
   | 'Casacos e jaquetas'
   | 'Outros'
 
@@ -370,7 +370,7 @@ function seedModeloProducts(): Product[] {
       id: 'modelo-camisa-1',
       nome: 'Camisa modelo 1',
       marca: 'Castro Multimarcas',
-      categoria: 'Camisetas e blusas',
+      categoria: 'Vestidos',
       subcategoria: 'Manga curta',
       preco: 89.9,
       imagens: [camisa1Img],
@@ -382,7 +382,7 @@ function seedModeloProducts(): Product[] {
       id: 'modelo-camisa-2',
       nome: 'Camisa modelo 2',
       marca: 'Castro Multimarcas',
-      categoria: 'Camisetas e blusas',
+      categoria: 'Vestidos',
       subcategoria: 'Manga curta',
       preco: 89.9,
       imagens: [camisa2Img],
@@ -394,7 +394,7 @@ function seedModeloProducts(): Product[] {
       id: 'modelo-camisa-3',
       nome: 'Camisa modelo 3',
       marca: 'Castro Multimarcas',
-      categoria: 'Camisetas e blusas',
+      categoria: 'Vestidos',
       subcategoria: 'Manga curta',
       preco: 89.9,
       imagens: [camisa3Img],
@@ -406,7 +406,7 @@ function seedModeloProducts(): Product[] {
       id: 'modelo-short-1',
       nome: 'Short modelo 1',
       marca: 'Castro Multimarcas',
-      categoria: 'Shorts e bermudas',
+      categoria: 'Conjuntos',
       subcategoria: 'Casual',
       preco: 69.9,
       imagens: [short1Img],
@@ -418,7 +418,7 @@ function seedModeloProducts(): Product[] {
       id: 'modelo-short-2',
       nome: 'Short modelo 2',
       marca: 'Castro Multimarcas',
-      categoria: 'Shorts e bermudas',
+      categoria: 'Conjuntos',
       subcategoria: 'Casual',
       preco: 69.9,
       imagens: [short2Img],
@@ -430,7 +430,7 @@ function seedModeloProducts(): Product[] {
       id: 'modelo-short-3',
       nome: 'Short modelo 3',
       marca: 'Castro Multimarcas',
-      categoria: 'Shorts e bermudas',
+      categoria: 'Conjuntos',
       subcategoria: 'Casual',
       preco: 69.9,
       imagens: [short3Img],
@@ -949,12 +949,12 @@ function storeAboutCardHtml(): string {
 }
 
 const CATEGORY_VALUES: Category[] = [
-  'Camisetas e blusas',
+  'Vestidos',
   'Calças e jeans',
   'Vestidos e saias',
-  'Shorts e bermudas',
+  'Conjuntos',
   'Calçados',
-  'Acessórios',
+  'Calças e Macacões',
   'Casacos e jaquetas',
   'Outros'
 ]
@@ -2265,10 +2265,10 @@ function cadastroScreen() {
               <h2 class="cadastro-club-shop-title">Loja</h2>
               <ul class="cadastro-club-links">
                 <li><span class="cadastro-club-link is-active">Novidades</span></li>
-                <li><span class="cadastro-club-link">Camisetas e blusas</span></li>
-                <li><span class="cadastro-club-link">Shorts e bermudas</span></li>
-                <li><span class="cadastro-club-link">Moda íntima</span></li>
-                <li><span class="cadastro-club-link">Acessórios</span></li>
+                <li><span class="cadastro-club-link">Vestidos</span></li>
+                <li><span class="cadastro-club-link">Conjuntos</span></li>
+                <li><span class="cadastro-club-link">Blusas e Tops</span></li>
+                <li><span class="cadastro-club-link">Calças e Macacões</span></li>
               </ul>
             </nav>
             <p class="cadastro-club-foot">${nomeLoja} — catálogo, carrinho e checkout em um só lugar.</p>
@@ -3139,7 +3139,7 @@ function adminScreen() {
           </label>
           <div class="full form-actions" style="flex-wrap: wrap; gap: 10px;">
             <button type="submit" class="btn primary">Salvar identidade</button>
-            <button type="button" class="btn" id="branding-reset">Restaurar padrão (Castro Multimarcas)</button>
+            <button type="button" class="btn" id="branding-reset">Restaurar padrão (Concept Dress)</button>
           </div>
         </form>
       </div>
